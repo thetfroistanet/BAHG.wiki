@@ -17,4 +17,4 @@ BAHG is a humble villager living off the land, he farms crops to get by. One day
 ### Entities 
 
 ***
-[Fire Boss](https://github.com/thetfroistanet/BAHG/wiki/Fire-Boss)
+* [Fire Boss](https://github.com/thetfroistanet/BAHG/wiki/Fire-Boss)
